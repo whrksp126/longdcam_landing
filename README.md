@@ -1,3 +1,3 @@
-# Longdcam Landing
+# GHC Landing
 
-Landing page for Longdcam - Multi-Camera Video Conferencing.
+Landing page for GHC - Multi-Camera Video Conferencing.
